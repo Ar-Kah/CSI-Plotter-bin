@@ -1,0 +1,7 @@
+idle 100kW 30sec
+ramp up 30sec
+quench 600kW 10sec
+ramp down 20sec
+cooling 400kW 30sec
+ramp down 20sec
+idle 100kW 30sec
