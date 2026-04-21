@@ -24,5 +24,3 @@ Jotta ohjelma toimii oikein, se täytyy purkaa ZIP-paketista ennen käyttöä:
    * Jos näin käy, paina ikkunasta tekstiä **Lisätiedot**.
    * Tämän jälkeen näkyviin tulee painike **Suorita joka tapauksessa**, jota painamalla ohjelma käynnistyy.
 
----
-*Jos ohjelman käytössä tai latauksessa ilmenee ongelmia, ole yhteydessä ylläpitäjään.*
