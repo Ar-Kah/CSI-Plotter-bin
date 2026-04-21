@@ -1,5 +1,5 @@
 # Plotter V2
-
+Lataus ohjeet voit katsoa main nimisen branchin README.md tiedostosta. Voit navigoida sinne painamalla V2 lukevaa painiketta vasemmalta yläkulmasta, josta esiintyy valikko, missä lukee main. Paina sitä ja pääset ensimmäisen Plotter ohjelman sivuille. Takaisin V2 tiedoston branchiin pääsee samalla tavalla.
 ## Käyttöohjeet
 
 Ohjelman käynnistyessä näkyviin tulevat komennot sekä teräs- että komposiittituulettimille prosenttimuodossa.
